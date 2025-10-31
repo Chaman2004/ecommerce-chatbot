@@ -4,10 +4,11 @@ import uuid
 from typing import Any, Dict, List, Optional
 
 from flask import current_app
-from langchain.agents import AgentType, initialize_agent
-from langchain.memory import ConversationBufferWindowMemory
-from langchain.schema import AIMessage, HumanMessage, SystemMessage
-from langchain.tools import Tool
+from langgraph.prebuilt import create_react_agent
+from langchain_classic.agents.agent import AgentExecutor
+from langchain_classic.memory.buffer_window import ConversationBufferWindowMemory
+from langchain_core.messages import AIMessage, HumanMessage, SystemMessage
+from langchain_core.tools import Tool
 from langchain_google_genai import ChatGoogleGenerativeAI
 from models.chat_session import ChatSession
 from models.message import Message
@@ -343,38 +344,18 @@ class ChatService:
                         chat_history.append(msg)
 
             tools = self.create_tools()
-            agent = initialize_agent(
+
+            from langchain import hub
+            prompt = hub.pull("hwchase17/react")
+
+            agent = create_react_agent(
                 tools=tools,
                 llm=self.llm,
-                agent=AgentType.CONVERSATIONAL_REACT_DESCRIPTION,
-                memory=memory,
-                verbose=True,
-                handle_parsing_errors=True,
+                prompt=prompt
             )
 
-            system_prompt = """You are Storey, an AI shopping assistant for an electronics e-commerce store.
-            You help customers find the perfect tech products based on their needs and preferences.   
-
-            Guidelines:            
-            - Be helpful, friendly, and knowledgeable about technology products
-            - Use the available tools to search for products, get details, and make recommendations
-            - Always provide specific product suggestions when possible
-            - Include prices, ratings, and key features in your responses
-            - Ask clarifying questions if the user's request is unclear
-            - Focus on electronics categories: smartphones, laptops, headphones, gaming equipment, smart home devices
-            - When a user wants to add a product to cart, use the add_to_cart tool with the product name or ID
-            - If the user says "add this to cart" or similar, use the product name from your most recent message
-
-            Available tools:
-            - search_products: Find products using semantic search. Input: search query (str).
-            - filter_products: Filter products. Input: JSON string with keys: category, subcategory, brand, min_price, max_price, min_rating, in_stock_only, features (list), search_query, limit.
-            - get_product_details: Get product details. Input: product ID (str).
-            - get_recommendations: Get recommendations. Input: product ID (str) or preference description (str).
-            - add_to_cart: Add a product to the user's cart. Input: JSON string with keys: product_id (str or product name), quantity (int, optional, default 1).
-            """
-
-            agent_input = {"input": f"{system_prompt}\n\nUser: {user_message}"}
-            result = agent(agent_input)
+            agent_executor = AgentExecutor(agent=agent, tools=tools, verbose=True)
+            result = agent_executor.invoke({"input": user_message})
             ai_response = (
                 result["output"]
                 if isinstance(result, dict) and "output" in result

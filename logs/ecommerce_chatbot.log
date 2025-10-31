@@ -1,0 +1,499 @@
+2025-10-31 07:48:27,980 INFO app: Logging configured successfully
+2025-10-31 07:48:27,980 INFO app: Logging configured successfully
+2025-10-31 07:48:28,038 INFO app: Logging configured successfully
+2025-10-31 07:48:28,038 INFO app: Logging configured successfully
+2025-10-31 07:48:28,038 INFO app: Logging configured successfully
+2025-10-31 07:48:28,038 INFO app: Logging configured successfully
+2025-10-31 07:48:43,116 INFO app: Logging configured successfully
+2025-10-31 07:48:43,116 INFO app: Logging configured successfully
+2025-10-31 07:48:43,149 INFO app: Logging configured successfully
+2025-10-31 07:48:43,149 INFO app: Logging configured successfully
+2025-10-31 07:48:43,149 INFO app: Logging configured successfully
+2025-10-31 07:48:43,149 INFO app: Logging configured successfully
+2025-10-31 07:48:43,179 WARNING werkzeug:  * Debugger is active!
+2025-10-31 07:48:43,179 WARNING werkzeug:  * Debugger is active!
+2025-10-31 07:55:44,689 INFO app: Logging configured successfully
+2025-10-31 07:55:44,689 INFO app: Logging configured successfully
+2025-10-31 07:55:44,723 INFO app: Logging configured successfully
+2025-10-31 07:55:44,723 INFO app: Logging configured successfully
+2025-10-31 07:55:44,723 INFO app: Logging configured successfully
+2025-10-31 07:55:44,723 INFO app: Logging configured successfully
+2025-10-31 07:55:44,783 ERROR utils.database_seeder: Error seeding products: (sqlite3.OperationalError) no such table: products
+[SQL: SELECT count(*) AS count_1
+FROM (SELECT products.id AS products_id, products.name AS products_name, products.description AS products_description, products.price AS products_price, products.original_price AS products_original_price, products.category AS products_category, products.subcategory AS products_subcategory, products.brand AS products_brand, products.rating AS products_rating, products.review_count AS products_review_count, products.image_url AS products_image_url, products.stock AS products_stock, products.features AS products_features, products.is_on_sale AS products_is_on_sale, products.sale_percentage AS products_sale_percentage, products.created_at AS products_created_at, products.updated_at AS products_updated_at, products.is_active AS products_is_active, products.embedding_id AS products_embedding_id
+FROM products) AS anon_1]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-31 07:55:44,783 ERROR utils.database_seeder: Error seeding products: (sqlite3.OperationalError) no such table: products
+[SQL: SELECT count(*) AS count_1
+FROM (SELECT products.id AS products_id, products.name AS products_name, products.description AS products_description, products.price AS products_price, products.original_price AS products_original_price, products.category AS products_category, products.subcategory AS products_subcategory, products.brand AS products_brand, products.rating AS products_rating, products.review_count AS products_review_count, products.image_url AS products_image_url, products.stock AS products_stock, products.features AS products_features, products.is_on_sale AS products_is_on_sale, products.sale_percentage AS products_sale_percentage, products.created_at AS products_created_at, products.updated_at AS products_updated_at, products.is_active AS products_is_active, products.embedding_id AS products_embedding_id
+FROM products) AS anon_1]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-31 07:56:13,791 INFO app: Logging configured successfully
+2025-10-31 07:56:13,791 INFO app: Logging configured successfully
+2025-10-31 07:56:13,826 ERROR flask_migrate: Error: Path doesn't exist: migrations.  Please use the 'init' command to create a new scripts folder.
+2025-10-31 07:56:44,987 INFO app: Logging configured successfully
+2025-10-31 07:56:44,987 INFO app: Logging configured successfully
+2025-10-31 07:57:15,902 INFO app: Logging configured successfully
+2025-10-31 07:57:15,902 INFO app: Logging configured successfully
+2025-10-31 07:57:45,975 INFO app: Logging configured successfully
+2025-10-31 07:57:45,975 INFO app: Logging configured successfully
+2025-10-31 07:58:12,311 INFO app: Logging configured successfully
+2025-10-31 07:58:12,311 INFO app: Logging configured successfully
+2025-10-31 07:58:12,339 INFO app: Logging configured successfully
+2025-10-31 07:58:12,339 INFO app: Logging configured successfully
+2025-10-31 07:58:12,339 INFO app: Logging configured successfully
+2025-10-31 07:58:12,339 INFO app: Logging configured successfully
+2025-10-31 07:58:12,383 INFO utils.database_seeder: Seeding 15 products...
+2025-10-31 07:58:12,383 INFO utils.database_seeder: Seeding 15 products...
+2025-10-31 07:58:12,488 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '6bfc2afbadf6a8c8eed7258dc19f7a8e', 'date': 'Fri, 31 Oct 2025 07:58:12 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:12,488 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '6bfc2afbadf6a8c8eed7258dc19f7a8e', 'date': 'Fri, 31 Oct 2025 07:58:12 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:12,488 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '6bfc2afbadf6a8c8eed7258dc19f7a8e', 'date': 'Fri, 31 Oct 2025 07:58:12 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:12,488 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '6bfc2afbadf6a8c8eed7258dc19f7a8e', 'date': 'Fri, 31 Oct 2025 07:58:12 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:12,488 ERROR utils.database_seeder: Error seeding product iPhone 15 Pro: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '6bfc2afbadf6a8c8eed7258dc19f7a8e', 'date': 'Fri, 31 Oct 2025 07:58:12 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:12,488 ERROR utils.database_seeder: Error seeding product iPhone 15 Pro: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '6bfc2afbadf6a8c8eed7258dc19f7a8e', 'date': 'Fri, 31 Oct 2025 07:58:12 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:12,732 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '2e6592c557f504cc5b19d4d426008c37', 'date': 'Fri, 31 Oct 2025 07:58:12 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:12,732 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '2e6592c557f504cc5b19d4d426008c37', 'date': 'Fri, 31 Oct 2025 07:58:12 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:12,732 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '2e6592c557f504cc5b19d4d426008c37', 'date': 'Fri, 31 Oct 2025 07:58:12 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:12,732 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '2e6592c557f504cc5b19d4d426008c37', 'date': 'Fri, 31 Oct 2025 07:58:12 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:12,733 ERROR utils.database_seeder: Error seeding product Samsung Galaxy S24 Ultra: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '2e6592c557f504cc5b19d4d426008c37', 'date': 'Fri, 31 Oct 2025 07:58:12 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:12,733 ERROR utils.database_seeder: Error seeding product Samsung Galaxy S24 Ultra: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '2e6592c557f504cc5b19d4d426008c37', 'date': 'Fri, 31 Oct 2025 07:58:12 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:13,942 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '9e9ee48f9398b8068b6f3f5d754c1b9c', 'date': 'Fri, 31 Oct 2025 07:58:13 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:13,942 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '9e9ee48f9398b8068b6f3f5d754c1b9c', 'date': 'Fri, 31 Oct 2025 07:58:13 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:13,942 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '9e9ee48f9398b8068b6f3f5d754c1b9c', 'date': 'Fri, 31 Oct 2025 07:58:13 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:13,942 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '9e9ee48f9398b8068b6f3f5d754c1b9c', 'date': 'Fri, 31 Oct 2025 07:58:13 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:13,942 ERROR utils.database_seeder: Error seeding product Google Pixel 8 Pro: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '9e9ee48f9398b8068b6f3f5d754c1b9c', 'date': 'Fri, 31 Oct 2025 07:58:13 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:13,942 ERROR utils.database_seeder: Error seeding product Google Pixel 8 Pro: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '9e9ee48f9398b8068b6f3f5d754c1b9c', 'date': 'Fri, 31 Oct 2025 07:58:13 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:14,372 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '89396cc4c7625a1f766c88b48420e04e', 'date': 'Fri, 31 Oct 2025 07:58:14 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:14,372 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '89396cc4c7625a1f766c88b48420e04e', 'date': 'Fri, 31 Oct 2025 07:58:14 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:14,372 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '89396cc4c7625a1f766c88b48420e04e', 'date': 'Fri, 31 Oct 2025 07:58:14 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:14,372 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '89396cc4c7625a1f766c88b48420e04e', 'date': 'Fri, 31 Oct 2025 07:58:14 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:14,373 ERROR utils.database_seeder: Error seeding product MacBook Pro 16" M3 Max: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '89396cc4c7625a1f766c88b48420e04e', 'date': 'Fri, 31 Oct 2025 07:58:14 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:14,373 ERROR utils.database_seeder: Error seeding product MacBook Pro 16" M3 Max: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '89396cc4c7625a1f766c88b48420e04e', 'date': 'Fri, 31 Oct 2025 07:58:14 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:14,474 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '591a18c4ef9f91e8126838ccdbc5794f', 'date': 'Fri, 31 Oct 2025 07:58:14 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:14,474 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '591a18c4ef9f91e8126838ccdbc5794f', 'date': 'Fri, 31 Oct 2025 07:58:14 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:14,474 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '591a18c4ef9f91e8126838ccdbc5794f', 'date': 'Fri, 31 Oct 2025 07:58:14 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:14,474 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '591a18c4ef9f91e8126838ccdbc5794f', 'date': 'Fri, 31 Oct 2025 07:58:14 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:14,474 ERROR utils.database_seeder: Error seeding product Dell XPS 13 Plus: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '591a18c4ef9f91e8126838ccdbc5794f', 'date': 'Fri, 31 Oct 2025 07:58:14 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:14,474 ERROR utils.database_seeder: Error seeding product Dell XPS 13 Plus: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '591a18c4ef9f91e8126838ccdbc5794f', 'date': 'Fri, 31 Oct 2025 07:58:14 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,017 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '7452702485c726ab0de7e45a7ac7286f', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,017 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '7452702485c726ab0de7e45a7ac7286f', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,017 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '7452702485c726ab0de7e45a7ac7286f', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,017 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '7452702485c726ab0de7e45a7ac7286f', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,018 ERROR utils.database_seeder: Error seeding product ASUS ROG Zephyrus G16: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '7452702485c726ab0de7e45a7ac7286f', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,018 ERROR utils.database_seeder: Error seeding product ASUS ROG Zephyrus G16: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '7452702485c726ab0de7e45a7ac7286f', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,109 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '85a52baab7323b1c7080ca78476f45c5', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,109 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '85a52baab7323b1c7080ca78476f45c5', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,109 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '85a52baab7323b1c7080ca78476f45c5', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,109 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '85a52baab7323b1c7080ca78476f45c5', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,109 ERROR utils.database_seeder: Error seeding product Sony WH-1000XM5: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '85a52baab7323b1c7080ca78476f45c5', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,109 ERROR utils.database_seeder: Error seeding product Sony WH-1000XM5: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '85a52baab7323b1c7080ca78476f45c5', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,194 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '780d57fc441d6b723bdfa8281f305203', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,194 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '780d57fc441d6b723bdfa8281f305203', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,194 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '780d57fc441d6b723bdfa8281f305203', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,194 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '780d57fc441d6b723bdfa8281f305203', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,194 ERROR utils.database_seeder: Error seeding product Apple AirPods Pro (2nd Gen): (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '780d57fc441d6b723bdfa8281f305203', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,194 ERROR utils.database_seeder: Error seeding product Apple AirPods Pro (2nd Gen): (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '780d57fc441d6b723bdfa8281f305203', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,594 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '42e51451b882193c3779d4f75b492e84', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,594 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '42e51451b882193c3779d4f75b492e84', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,594 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '42e51451b882193c3779d4f75b492e84', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,594 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '42e51451b882193c3779d4f75b492e84', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,595 ERROR utils.database_seeder: Error seeding product Bose QuietComfort Ultra: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '42e51451b882193c3779d4f75b492e84', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:15,595 ERROR utils.database_seeder: Error seeding product Bose QuietComfort Ultra: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '42e51451b882193c3779d4f75b492e84', 'date': 'Fri, 31 Oct 2025 07:58:15 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:16,603 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '0b46b5f8b79ba43a437a5d00564c00b1', 'date': 'Fri, 31 Oct 2025 07:58:16 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:16,603 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '0b46b5f8b79ba43a437a5d00564c00b1', 'date': 'Fri, 31 Oct 2025 07:58:16 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:16,603 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '0b46b5f8b79ba43a437a5d00564c00b1', 'date': 'Fri, 31 Oct 2025 07:58:16 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:16,603 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '0b46b5f8b79ba43a437a5d00564c00b1', 'date': 'Fri, 31 Oct 2025 07:58:16 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:16,604 ERROR utils.database_seeder: Error seeding product PlayStation 5 Slim: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '0b46b5f8b79ba43a437a5d00564c00b1', 'date': 'Fri, 31 Oct 2025 07:58:16 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:16,604 ERROR utils.database_seeder: Error seeding product PlayStation 5 Slim: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '0b46b5f8b79ba43a437a5d00564c00b1', 'date': 'Fri, 31 Oct 2025 07:58:16 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:16,953 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '206bd69cc87240663ed93931eb9e0f2d', 'date': 'Fri, 31 Oct 2025 07:58:16 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:16,953 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '206bd69cc87240663ed93931eb9e0f2d', 'date': 'Fri, 31 Oct 2025 07:58:16 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:16,953 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '206bd69cc87240663ed93931eb9e0f2d', 'date': 'Fri, 31 Oct 2025 07:58:16 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:16,953 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '206bd69cc87240663ed93931eb9e0f2d', 'date': 'Fri, 31 Oct 2025 07:58:16 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:16,954 ERROR utils.database_seeder: Error seeding product Xbox Series X: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '206bd69cc87240663ed93931eb9e0f2d', 'date': 'Fri, 31 Oct 2025 07:58:16 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:16,954 ERROR utils.database_seeder: Error seeding product Xbox Series X: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '206bd69cc87240663ed93931eb9e0f2d', 'date': 'Fri, 31 Oct 2025 07:58:16 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:17,345 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': 'c2c593c5b35fce156e0526be5747f83d', 'date': 'Fri, 31 Oct 2025 07:58:17 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:17,345 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': 'c2c593c5b35fce156e0526be5747f83d', 'date': 'Fri, 31 Oct 2025 07:58:17 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:17,345 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': 'c2c593c5b35fce156e0526be5747f83d', 'date': 'Fri, 31 Oct 2025 07:58:17 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:17,345 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': 'c2c593c5b35fce156e0526be5747f83d', 'date': 'Fri, 31 Oct 2025 07:58:17 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:17,345 ERROR utils.database_seeder: Error seeding product Razer DeathAdder V3 Pro: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': 'c2c593c5b35fce156e0526be5747f83d', 'date': 'Fri, 31 Oct 2025 07:58:17 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:17,345 ERROR utils.database_seeder: Error seeding product Razer DeathAdder V3 Pro: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': 'c2c593c5b35fce156e0526be5747f83d', 'date': 'Fri, 31 Oct 2025 07:58:17 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:17,765 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '2d9bf3e342eeb2e4d0f8eafd58ea99f8', 'date': 'Fri, 31 Oct 2025 07:58:17 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:17,765 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '2d9bf3e342eeb2e4d0f8eafd58ea99f8', 'date': 'Fri, 31 Oct 2025 07:58:17 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:17,765 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '2d9bf3e342eeb2e4d0f8eafd58ea99f8', 'date': 'Fri, 31 Oct 2025 07:58:17 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:17,765 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '2d9bf3e342eeb2e4d0f8eafd58ea99f8', 'date': 'Fri, 31 Oct 2025 07:58:17 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:17,766 ERROR utils.database_seeder: Error seeding product Amazon Echo Studio: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '2d9bf3e342eeb2e4d0f8eafd58ea99f8', 'date': 'Fri, 31 Oct 2025 07:58:17 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:17,766 ERROR utils.database_seeder: Error seeding product Amazon Echo Studio: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '2d9bf3e342eeb2e4d0f8eafd58ea99f8', 'date': 'Fri, 31 Oct 2025 07:58:17 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:17,850 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '129a7384ae816e5ce99843f5bc86b880', 'date': 'Fri, 31 Oct 2025 07:58:17 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:17,850 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '129a7384ae816e5ce99843f5bc86b880', 'date': 'Fri, 31 Oct 2025 07:58:17 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:17,850 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '129a7384ae816e5ce99843f5bc86b880', 'date': 'Fri, 31 Oct 2025 07:58:17 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:17,850 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '129a7384ae816e5ce99843f5bc86b880', 'date': 'Fri, 31 Oct 2025 07:58:17 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:17,850 ERROR utils.database_seeder: Error seeding product Nest Thermostat: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '129a7384ae816e5ce99843f5bc86b880', 'date': 'Fri, 31 Oct 2025 07:58:17 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:17,850 ERROR utils.database_seeder: Error seeding product Nest Thermostat: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': '129a7384ae816e5ce99843f5bc86b880', 'date': 'Fri, 31 Oct 2025 07:58:17 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:18,371 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': 'c217795d25195023401d511914139b8d', 'date': 'Fri, 31 Oct 2025 07:58:18 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:18,371 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': 'c217795d25195023401d511914139b8d', 'date': 'Fri, 31 Oct 2025 07:58:18 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:18,371 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': 'c217795d25195023401d511914139b8d', 'date': 'Fri, 31 Oct 2025 07:58:18 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:18,371 ERROR services.vector_service: Failed to initialize vector service: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': 'c217795d25195023401d511914139b8d', 'date': 'Fri, 31 Oct 2025 07:58:18 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:18,371 ERROR utils.database_seeder: Error seeding product Ring Video Doorbell Pro 2: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': 'c217795d25195023401d511914139b8d', 'date': 'Fri, 31 Oct 2025 07:58:18 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:18,371 ERROR utils.database_seeder: Error seeding product Ring Video Doorbell Pro 2: (401)
+Reason: Unauthorized
+HTTP response headers: HTTPHeaderDict({'x-pinecone-api-version': '2024-04', 'x-cloud-trace-context': 'c217795d25195023401d511914139b8d', 'date': 'Fri, 31 Oct 2025 07:58:18 GMT', 'content-type': 'text/html', 'server': 'Google Frontend', 'Content-Length': '15', 'Via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000'})
+HTTP response body: Invalid API Key
+
+2025-10-31 07:58:18,375 INFO utils.database_seeder: Products seeded successfully
+2025-10-31 07:58:18,375 INFO utils.database_seeder: Products seeded successfully
